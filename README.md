@@ -1,0 +1,2 @@
+# Free-My-Tv-minimalist-Fork-for-Samsung-tvs-Tizen-OS-
+A minimalist fork designed to make the Samsung TV home screen launcher as visually and aesthetically simple as possible, through a fork based on "Free My TV," Furthermore, with the tests done with Vetro, I was able to conclude that it can be set as a custom launcher after a complete TV shutdown, and can also be used normally with the home button.
